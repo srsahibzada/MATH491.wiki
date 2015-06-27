@@ -1,0 +1,2 @@
+## 27 June 2015
+Taylor tested the neural network to match GCD's; code is testnet2.py and sample output is also posted. Sarah wrote automated file generators and started on graphers for GCD, factor,  and CSV parsing functions.
